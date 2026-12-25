@@ -1,0 +1,132 @@
+.map {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: #181d24;
+}
+.leaflet-tile-pane {
+  filter: grayscale(1) invert(1) brightness(0.48) contrast(0.89) sepia(0.28)
+    hue-rotate(165deg) saturate(1.75);
+}
+.leaflet-control-attribution.leaflet-control {
+  background: #14191ec9;
+  color: #b1bbc6;
+  font-size: 10px;
+}
+.leaflet-control-attribution a {
+  color: inherit;
+}
+.heat {
+  z-index: 450;
+  inset: 0;
+  pointer-events: none;
+}
+.lineLabel.leaflet-tooltip {
+  padding: 0;
+  border: none;
+  background: none;
+  opacity: 1 !important;
+}
+.lineLabel b {
+  display: block;
+  border-radius: 6px;
+  padding: 4px 7px;
+  color: #111;
+  font: 700 14px "Space Grotesk Variable";
+}
+.draw,
+.offline {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  width: min(340px, 92vw);
+}
+.offline {
+  top: auto;
+  bottom: 25px;
+  background: #191e24;
+  padding: 8px;
+}
+.login,
+form {
+  margin-top: 20px;
+}
+.badge {
+  max-width: 95px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  display: block;
+}
+.item b,
+.badge {
+  overflow-wrap: normal;
+}
+.rating select {
+  background: #14191f;
+  padding: 4px;
+}
+.rating svg {
+  width: 18px;
+}
+.rating .row {
+  gap: 2px;
+}
+.page .panel {
+  overflow: hidden;
+}
+.chart small {
+  font-size: 11px;
+}
+.draw p {
+  font-size: 13px;
+}
+dialog form label {
+  margin: 9px 0;
+}
+.field {
+  padding: 9px;
+}
+.summary h2 {
+  font-size: 18px;
+}
+.numbers strong {
+  font-size: 22px;
+}
+.summary .numbers strong {
+  font-size: clamp(16px, 4.6vw, 22px);
+}
+.summary .numbers > div + div {
+  padding-left: 10px;
+}
+.tools {
+  z-index: 2;
+}
+.map .leaflet-control-attribution svg {
+  height: 9px;
+  width: 12px;
+}
+@media (max-width: 800px) {
+  .draw {
+    left: 4vw;
+    top: 10px;
+    padding: 12px;
+  }
+  .draw h2 {
+    font-size: 16px;
+  }
+  .offline {
+    bottom: 148px;
+  }
+  .map .leaflet-control-attribution {
+    font-size: 8px;
+  }
+  .summary h2 {
+    font-size: 16px;
+  }
+  .rating button {
+    padding: 2px;
+  }
+  .summary {
+    bottom: 15px;
+  }
+}
